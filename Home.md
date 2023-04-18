@@ -1,1 +1,18 @@
-Welcome to the Y_ARK_PD wiki!
+# Markdown什么的不会写啦
+
+## 人物
++ 煌
++ 阿米娅
++ 红
++ 灰喉
++ 迷迭香
++ 临光
++ 陈
++ 卡宾诺格
+
+## 物品
++ 武器
++ 神器
++ [戒指](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%88%92%E6%8C%87)
++ 法杖
++ 其他
