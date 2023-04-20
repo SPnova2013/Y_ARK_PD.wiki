@@ -18,4 +18,4 @@
 + 其他
 
 ## 机制
-+ 房间
++ [房间](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%88%BF%E9%97%B4)
