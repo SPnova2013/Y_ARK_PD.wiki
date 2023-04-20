@@ -16,3 +16,6 @@
 + [戒指](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%88%92%E6%8C%87)
 + 法杖
 + 其他
+
+## 机制
++ 房间
