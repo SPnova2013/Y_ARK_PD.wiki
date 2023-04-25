@@ -3,7 +3,7 @@
 ## 人物
 + [煌](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E7%85%8C)
 + [阿米娅](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E9%98%BF%E7%B1%B3%E5%A8%85)
-+ 红
++ [红](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E7%BA%A2)
 + 灰喉
 + 迷迭香
 + 临光
