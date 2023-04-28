@@ -12,7 +12,7 @@
 
 ## 物品
 + [武器](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%AD%A6%E5%99%A8)
-+ 神器
++ [神器](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E7%A5%9E%E5%99%A8)
 + [戒指](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%88%92%E6%8C%87)
 + [雨2物品](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E9%9B%A82%E7%89%A9%E5%93%81)
 + 法杖
