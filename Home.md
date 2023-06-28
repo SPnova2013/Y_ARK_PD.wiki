@@ -16,7 +16,7 @@
 + [戒指](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%88%92%E6%8C%87)
 + [雨2物品](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E9%9B%A82%E7%89%A9%E5%93%81)
 + 法杖
-+ 其他
++ [其他](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E5%85%B6%E4%BB%96)
 
 ## 机制
 + [房间](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%88%BF%E9%97%B4)
