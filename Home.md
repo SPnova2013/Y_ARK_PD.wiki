@@ -15,7 +15,7 @@
 + [神器](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E7%A5%9E%E5%99%A8)
 + [戒指](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%88%92%E6%8C%87)
 + [雨2物品](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E9%9B%A82%E7%89%A9%E5%93%81)
-+ 法杖
++ [法杖](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%B3%95%E6%9D%96)
 + [其他](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E5%85%B6%E4%BB%96)
 
 ## 机制
