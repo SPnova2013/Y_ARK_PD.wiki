@@ -6,7 +6,7 @@
 + [红](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E7%BA%A2)
 + 灰喉
 + 迷迭香
-+ 临光
++ [临光](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E4%B8%B4%E5%85%89)
 + 陈
 + 卡宾诺格
 
