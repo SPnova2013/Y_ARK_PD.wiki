@@ -21,3 +21,4 @@
 ## 机制
 + [房间](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%88%BF%E9%97%B4)
 + [敌人](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%95%8C%E4%BA%BA)
++ [挑战](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%8C%91%E6%88%98)
