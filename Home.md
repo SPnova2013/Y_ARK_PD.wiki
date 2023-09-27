@@ -9,6 +9,7 @@
 + [临光](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E4%B8%B4%E5%85%89)
 + 陈
 + 卡宾诺格
++ 才羽绿
 
 ## 物品
 + [武器](https://github.com/SPnova2013/Y_ARK_PD/wiki/%E6%AD%A6%E5%99%A8)
